@@ -1,0 +1,149 @@
+/* Background and center layout */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* background: url("film.webp") no-repeat center center/cover; */
+  backdrop-filter: blur(3px);
+}
+
+/* Card style */
+.register-card {
+  position: relative;
+  display: flex;
+  width: 850px;
+  height: 600px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+}
+
+.close-btn i {
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.close-btn:hover {
+  background: #ff4d4f;
+  transform: scale(1.05);
+}
+
+.close-btn:hover i {
+  color: #fff;
+}
+
+/* Left side image */
+.register-left {
+  flex: 1;
+}
+
+.register-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right side form */
+.register-right {
+  flex: 1;
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.register-right h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #333;
+}
+
+.register-right p {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.register-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-right input {
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.register-right input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.register-right button {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.register-right button:hover {
+  background-color: #0056b3;
+}
+
+/* Link to Login */
+.login-link {
+  margin-top: 15px;
+  text-align: center;
+  color: #333;
+}
+
+.login-link span {
+  color: #007bff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-link span:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .register-card {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  .register-left {
+    display: none;
+  }
+}

@@ -1,0 +1,134 @@
+/* Main container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #0f0f0f;
+}
+
+/* Card layout */
+.login-card {
+  position: relative;
+  display: flex;
+  width: 800px;
+  height: 500px;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Close button styling */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+ 
+}
+.close-btn i{
+  padding: 25px;
+  font-size: 25px;
+  font-weight: bolder;
+}
+.close-btn i {
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.close-btn:hover {
+  background: #ff4d4f;
+  transform: scale(1.05);
+}
+
+.close-btn:hover i {
+  color: #fff;
+}
+
+/* Left side */
+.login-left {
+  flex: 1;
+}
+
+.login-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right side */
+.login-right {
+  flex: 1;
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.login-right h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #333;
+}
+
+.login-right p {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.login-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-right input {
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.login-right input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.login-right button {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-right button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login-card {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+  .login-left {
+    display: none;
+  }
+}

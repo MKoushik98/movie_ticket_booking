@@ -1,0 +1,105 @@
+.img {
+    width: 145px;
+    height: 27px;
+    font-family: Outfit;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 28px;
+    leading-trim: CAP_HEIGHT;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    /* spacing between items */
+    border-radius: 68px;
+    /* border: 1px solid #B7B7B726; */
+    padding: 0 20px;
+    height: 50px;
+    border: 1px solid #B7B7B7;
+    background-color: #B7B7B726;
+
+
+
+}
+
+.menu ul {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    width: 330;
+    height: 18;
+    top: 38px;
+    left: 557px;
+
+    opacity: 1;
+
+}
+
+.menu ul li {
+    /* color: white; */
+    width: 38;
+    height: 18;
+    top: 38px;
+    left: 557px;
+
+    opacity: 1;
+    font-family: Outfit;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+
+}
+
+.button button {
+    background-color: #F84565;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 16px;
+    cursor: pointer;
+    padding: 10px;
+    width: 100px;
+    /* height: 18px; */
+    top: 38px;
+    left: 1201px;
+    angle: 0 deg;
+    opacity: 1;
+    font-family: Outfit;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.headers {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    /* background: #09090B; */
+    width: 1440;
+    height: 3292;
+    angle: 0 deg;
+    opacity: 1;
+
+
+}
